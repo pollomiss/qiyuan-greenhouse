@@ -1,0 +1,16 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "栖园 · 温室环境智控与规则联锁"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "温室环境智控与规则联锁系统"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "栖园"
+    }
+  ]
+}
