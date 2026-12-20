@@ -1,4 +1,4 @@
-import { promptAction, router } from '@kit.ArkUI';
+﻿import { promptAction, router } from '@kit.ArkUI';
 import { C } from '../common/Theme';
 import { TimeUtil } from '../common/TimeUtil';
 import { Device, DeviceType } from '../model/Device';
@@ -274,7 +274,6 @@ struct DevicePage {
     .width('100%')
     .height('100%')
     .backgroundColor(C.bg)
-    .expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.TOP, SafeAreaEdge.BOTTOM])
   }
 
   @Builder
@@ -303,3 +302,4 @@ struct DevicePage {
     .borderRadius(14)
   }
 }
+

@@ -1,4 +1,4 @@
-import { AbilityConstant, ConfigurationConstant, UIAbility, Want } from '@kit.AbilityKit';
+﻿import { AbilityConstant, ConfigurationConstant, UIAbility, Want } from '@kit.AbilityKit';
 import { hilog } from '@kit.PerformanceAnalysisKit';
 import { window } from '@kit.ArkUI';
 import { appStore } from '../service/StateStore';
@@ -26,7 +26,7 @@ export default class EntryAbility extends UIAbility {
 
     try {
       const mainWindow: window.Window = windowStage.getMainWindowSync();
-      mainWindow.setWindowLayoutFullScreen(true);
+      mainWindow.setWindowLayoutFullScreen(false);
       mainWindow.setWindowSystemBarProperties({
         statusBarColor: '#0A1410',
         navigationBarColor: '#0A1410',
@@ -51,3 +51,4 @@ export default class EntryAbility extends UIAbility {
     hilog.info(DOMAIN, 'qiyuan', '%{public}s', 'Ability onBackground');
   }
 }
+

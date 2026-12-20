@@ -63,15 +63,23 @@ entry/src/main/ets/
 
 ## 页面截图
 
-> 截图待补：运行后放在 `screenshots/` 目录，文件名与下面一致。
-
-| 页面 | 文件 |
+| 温室总览 | 设备调节 |
 |---|---|
-| 温室总览 | `screenshots/01-home.png` |
-| 设备调节 | `screenshots/02-device.png` |
-| 规则编辑与试运行 | `screenshots/03-rule-editor.png` |
-| 统计 | `screenshots/04-stats.png` |
-| 重启前后对比 | `screenshots/05-restore.png` |
+| ![温室总览](screenshots/01-home.jpg) | ![设备调节](screenshots/02-device.jpg) |
+
+| 规则编辑 | 试运行 |
+|---|---|
+| ![规则编辑](screenshots/03-rule-editor.jpg) | ![试运行](screenshots/04-rule-dryrun.jpg) |
+
+| 规则中心 | 作物管理 |
+|---|---|
+| ![规则中心](screenshots/05-rules.jpg) | ![作物管理](screenshots/06-crop.jpg) |
+
+| 统计分析 | 设置与本地数据 |
+|---|---|
+| ![统计分析](screenshots/07-stats.jpg) | ![设置](screenshots/08-settings.jpg) |
+
+重启前后对比：[关闭前](screenshots/09-restart-before.jpg) / [重启后](screenshots/10-restart-after.jpg)
 
 ## 内置规则
 

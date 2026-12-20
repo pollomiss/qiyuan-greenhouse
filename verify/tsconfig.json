@@ -1,0 +1,1 @@
+﻿{"compilerOptions":{"module":"commonjs","target":"es2019","outDir":"build","rootDir":"src","skipLibCheck":true},"include":["src/**/*.ts"]}

@@ -552,8 +552,8 @@ struct RuleEditor {
     .width('100%')
     .height('100%')
     .backgroundColor(C.bg)
-    .expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.TOP, SafeAreaEdge.BOTTOM])
   }
 }
+
 
 

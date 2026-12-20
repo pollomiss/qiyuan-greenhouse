@@ -37,6 +37,16 @@ export struct HomeView {
     return '☀️';
   }
 
+  private activeCount(): number {
+    let n: number = 0;
+    for (let i = 0; i < this.store.devices.length; i++) {
+      if (this.store.devices[i].on) {
+        n++;
+      }
+    }
+    return n;
+  }
+
   private alarm(): AppEvent | null {
     for (let i = 0; i < this.store.events.length; i++) {
       const e: AppEvent = this.store.events[i];
@@ -144,7 +154,7 @@ export struct HomeView {
               .borderRadius(20)
               .padding({ left: 10, right: 10, top: 5, bottom: 5 })
             Blank()
-            Text('详情 ›')
+            Text('')
               .fontSize(11)
               .fontColor('#062014')
           }
@@ -253,7 +263,6 @@ export struct HomeView {
           SectionHeader({
             title: '场景模式',
             sub: '一键批量下发设备状态',
-            action: '全部 ›'
           })
           Scroll() {
             Row({ space: 10 }) {
@@ -292,7 +301,7 @@ export struct HomeView {
               .fontWeight(FontWeight.Bold)
               .fontColor(C.text)
             Blank()
-            Text(this.store.devices.filter((d: Device) => d.on).length.toString() + ' / 8 运行中')
+            Text('共 8 台设备')
               .fontSize(11)
               .fontColor(C.green)
           }
@@ -327,7 +336,6 @@ export struct HomeView {
           SectionHeader({
             title: '自动化动态',
             sub: '最近 3 条事件',
-            action: '全部 ›'
           })
           ForEach(this.store.events.slice(0, 3), (event: AppEvent) => {
             EventRow({
@@ -360,4 +368,7 @@ export struct HomeView {
     .align(Alignment.Top)
   }
 }
+
+
+
 

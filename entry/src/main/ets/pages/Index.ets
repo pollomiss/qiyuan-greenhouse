@@ -156,7 +156,7 @@ struct Index {
       angle: 180,
       colors: [[C.bgTop, 0.0], [C.bg, 0.45], [C.bg, 1.0]]
     })
-    .expandSafeArea([SafeAreaType.SYSTEM], [SafeAreaEdge.TOP, SafeAreaEdge.BOTTOM])
   }
 }
+
 
